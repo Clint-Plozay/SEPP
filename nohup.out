@@ -1,0 +1,10 @@
+Watching for file changes with StatReloader
+[03/Oct/2025 01:11:29] "GET / HTTP/1.1" 200 13
+Not Found: /favicon.ico
+[03/Oct/2025 01:11:29] "GET /favicon.ico HTTP/1.1" 404 2376
+[03/Oct/2025 01:11:35] "GET / HTTP/1.1" 200 13
+[03/Oct/2025 01:11:36] "GET / HTTP/1.1" 200 13
+[03/Oct/2025 01:12:55] "GET / HTTP/1.1" 200 13
+[03/Oct/2025 02:04:38] "GET / HTTP/1.1" 200 13
+Not Found: /favicon.ico
+[03/Oct/2025 02:04:38] "GET /favicon.ico HTTP/1.1" 404 2376
